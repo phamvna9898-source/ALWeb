@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Colorful Function Menu</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 30px 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #d9f3ff, #fff1f8, #e4fff0);
+}
+
+.container {
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 30px;
+    color: #4389ed;
+    text-shadow: 2px 3px white;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #7794b8;
+    margin-bottom: 28px;
+    font-size: 14px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-height: 88px;
+    padding: 16px;
+    border-radius: 22px;
+    text-decoration: none;
+    color: #35527a;
+    background: linear-gradient(135deg, #ffffff, #dff5ff);
+    border: 2px solid #a5e3ff;
+    box-shadow: 0 6px 0 #c4eaff, 0 10px 20px #91cce833;
+    transition: transform 0.25s, box-shadow 0.25s;
+    animation: appear 0.6s ease both;
+}
+
+.menu a:nth-child(2) {
+    background: linear-gradient(135deg, #fff, #ffe1ef);
+    border-color: #ffb6d2;
+    box-shadow: 0 6px 0 #ffc8df, 0 10px 20px #f5a8cb33;
+}
+
+.menu a:nth-child(3) {
+    background: linear-gradient(135deg, #fff, #fff0b9);
+    border-color: #ffdb65;
+    box-shadow: 0 6px 0 #ffe59a, 0 10px 20px #f6d47733;
+}
+
+.menu a:nth-child(4) {
+    background: linear-gradient(135deg, #fff, #efddff);
+    border-color: #d5b4ff;
+    box-shadow: 0 6px 0 #e0c9ff, 0 10px 20px #cbb0f833;
+}
+
+.menu a:nth-child(5) {
+    background: linear-gradient(135deg, #fff, #d4ffeb);
+    border-color: #86edc1;
+    box-shadow: 0 6px 0 #a6f4d2, 0 10px 20px #91e9c133;
+}
+
+.menu a:hover {
+    transform: translateY(-4px) scale(1.02);
+}
+
+.icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    background: #ffffffcc;
+    font-size: 26px;
+}
+
+.info {
+    flex: 1;
+    text-align: left;
+}
+
+.info h2 {
+    font-size: 17px;
+    color: #3778c8;
+    margin-bottom: 6px;
+}
+
+.info p {
+    font-size: 12px;
+    color: #7187a5;
+}
+
+.arrow {
+    font-size: 26px;
+    color: #5b9ef5;
+}
+
+.footer {
+    margin-top: 28px;
+    color: #72a9d8;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 360px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    .menu a {
+        padding: 12px;
+        gap: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>✨ R11213003-阮范海雲的選單 ✨</h1>
+
+    <p class="subtitle">
+        Choose your favorite destination!
+    </p>
+
+    <div class="menu">
+
+        <a href="https://reurl.cc/KEgaNR" class="menu-item">
+            <div class="icon">🌐</div>
+            <div class="info">
+                <h2>01 | 成績查詢</h2>
+                <p>探索更多資訊</p>
+            </div>
+            <span class="arrow">➜</span>
+        </a>
+
+        <a href="https://r11213003-haiyun.lovable.app" class="menu-item">
+            <div class="icon">🎬</div>
+            <div class="info">
+                <h2>02 | 旅遊網站</h2>
+                <p>觀看精彩影片</p>
+            </div>
+            <span class="arrow">➜</span>
+        </a>
+
+        <a href="https://www.wikipedia.org" class="menu-item">
+            <div class="icon">📚</div>
+            <div class="info">
+                <h2>03 | 知識百科</h2>
+                <p>學習新知識</p>
+            </div>
+            <span class="arrow">➜</span>
+        </a>
+
+        <a href="https://surl.li/thbwsm" target="_blank" class="menu-item">
+            <div class="icon">🌐</div>
+            <div class="info">
+                <h2>04 | Timetable </h2>
+                <p>探索更多資訊</p>
+            </div>
+            <span class="arrow">➜</span>
+        </a>
+
+        <a href="https://www.google.com/maps" class="menu-item">
+            <div class="icon">🗺️</div>
+            <div class="info">
+                <h2>05 | 地圖導航</h2>
+                <p>探索世界各地</p>
+            </div>
+            <span class="arrow">➜</span>
+        </a>
+
+    </div>
+
+    <div class="footer">
+        💖 HAVE A NICE DAY 💖
+    </div>
+
+</div>
+
+<script>
+    // 獲取所有選單項目
+    const menuItems = document.querySelectorAll('.menu-item');
+
+    // 為每個項目綁定點擊事件
+    menuItems.forEach((item, index) => {
+
+        item.addEventListener('click', function(event) {
+
+            // 獲取網址
+            const targetUrl = this.getAttribute('href');
+
+            // 如果點擊的是第四個選項 (index === 3) hoặc có target="_blank", cho phép mở tab mới bình thường qua HTML
+            if (index === 3) {
+                return; // Giữ nguyên hành vi mở tab mới của target="_blank"
+            }
+
+            // Ngăn chặn mặc định cho các mục khác nếu dùng hiệu ứng chuyển trang bằng JS
+            event.preventDefault();
+
+            // 延遲 300 毫秒，讓動畫完整呈現
+            setTimeout(() => {
+                if (targetUrl) {
+                    if (index === 0) {
+                        window.open(targetUrl, 'rf');
+                    } else {
+                        window.location.href = targetUrl;
+                    }
+                }
+            }, 300);
+
+        });
+
+    });
+</script>
+
+</body>
+</html>
